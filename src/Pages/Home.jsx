@@ -1,9 +1,9 @@
 // We are importing here React (useState) and the parent components
 
 import React, { useState } from 'react';
-import Header from '../components/Header';
-import RegistrationForm from '../components/RegistrationForm';
-import BusinessGrid from '../components/BusinessGrid';
+import Header from '../Components/Header';
+import RegistrationForm from '../Components/RegistrationForm';
+import BusinessGrid from '../Components/BusinessGrid';
 
 // Here we got the refreshKey state
 const Home = () => {

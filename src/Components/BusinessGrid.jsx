@@ -36,10 +36,12 @@ const BusinessGrid = ({ refreshTrigger }) => { // passed the prop here from Home
       <h2 className="text-2xl font-bold mb-6 text-primary-blue">Business Directory</h2> {/* styled heading*/}
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8"> {/* styled responsive grid*/}
         {businesses.length > 0 ? (
-          businesses.map((biz) => <BusinessCard key={biz.id} business={biz} />) // mapping over the businesses array and then rendering the BusinessCard component with the key and business props for each business IF BUSINESS IS OVER 0
-        ) : ( // If not (else) return this
-          <div className="text-center py-16 text-text-light col-span-full"> {/* style for the text*/}
-            No businesses found. Be the first to register! {/* the text*/}
+          /* mapping over the businesses array and then rendering the BusinessCard component */
+          businesses.map((biz) => <BusinessCard key={biz.id} business={biz} />) 
+        ) : ( 
+          /* If no businesses are found, show this message */
+          <div className="text-center py-16 text-text-light col-span-full"> 
+            No businesses found. Be the first to register! 
           </div>
         )}
       </div>
